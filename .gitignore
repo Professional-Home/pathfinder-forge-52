@@ -22,7 +22,6 @@ dist-ssr
 .dev.vars
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -31,11 +30,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-.env
-.env.local
 .staging-admin-session.json
 .staging-test-manifest.json
-.env.production
 .env.*.local
 
 # ML datasets and weights
@@ -79,6 +75,6 @@ ml-data/colony-training/*
 __pycache__/
 *.pyc
 .vercel
-.env*
 supabase/.temp/
 scratch/
+config.bat
